@@ -1,0 +1,1 @@
+Die [Lizenz](https://github.com/CodeCrops/VertretungsplanGymWen/blob/master/LICENSE) kann [hier](https://github.com/CodeCrops/VertretungsplanGymWen/blob/master/LICENSE) gefunden werden.
